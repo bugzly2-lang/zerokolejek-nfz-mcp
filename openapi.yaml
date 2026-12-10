@@ -1,0 +1,118 @@
+openapi: 3.1.0
+info:
+  title: Zero kolejek — Polish NFZ Healthcare Queues API
+  version: 1.0.0
+  description: >
+    Free, read-only API for looking up Polish public healthcare (NFZ) clinic
+    waiting times across Poland, including phone-verified appointment availability.
+  contact:
+    name: Zero kolejek
+    url: https://zerokolejek.pl
+    email: hej@zerokolejek.pl
+servers:
+  - url: https://zerokolejek.pl
+paths:
+  /api/public/queues_list:
+    get:
+      operationId: findNfzClinicsList
+      summary: List fastest NFZ clinics for a city and specialty (flat JSON array)
+      parameters:
+        - name: city
+          in: query
+          required: true
+          description: Polish city name (e.g. Gdańsk, Warszawa, Kraków, Wrocław, Poznań).
+          schema:
+            type: string
+            default: Gdańsk
+        - name: specialty
+          in: query
+          required: true
+          description: Specialty slug or Polish/English name (e.g. neurolog, ginekolog, dentysta, ortopeda, psychiatra).
+          schema:
+            type: string
+            default: neurolog
+        - name: limit
+          in: query
+          required: false
+          description: Maximum number of clinics to return (1-20).
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 20
+            default: 10
+      responses:
+        '200':
+          description: Array of matching NFZ clinics sorted by waiting time.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Clinic'
+        '400':
+          description: Unknown specialty or invalid parameters.
+        '429':
+          description: Rate limit exceeded (120 requests/hour per IP).
+  /api/public/queues:
+    get:
+      operationId: findNfzClinics
+      summary: Search NFZ clinics with metadata wrapper
+      parameters:
+        - name: city
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: specialty
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 20
+            default: 10
+      responses:
+        '200':
+          description: Search result envelope containing clinics array.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  city:
+                    type: string
+                  specialty:
+                    type: string
+                  clinics:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Clinic'
+components:
+  schemas:
+    Clinic:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        address:
+          type: string
+        city:
+          type: string
+        wait_days:
+          type: integer
+        verified_by_phone:
+          type: boolean
+        phone:
+          type: string
+        url:
+          type: string
+          format: uri

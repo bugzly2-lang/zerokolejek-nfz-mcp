@@ -1,0 +1,29 @@
+{
+  "name": "zerokolejek-nfz-mcp",
+  "version": "1.0.0",
+  "description": "MCP server and public API client for Polish NFZ public healthcare waiting times (zerokolejek.pl)",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "zerokolejek-nfz-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nfz",
+    "poland",
+    "healthcare",
+    "queues",
+    "open-data",
+    "zerokolejek"
+  ],
+  "homepage": "https://zerokolejek.pl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bugzly2-lang/zerokolejek-nfz-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
