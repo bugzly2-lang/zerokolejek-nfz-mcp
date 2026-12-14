@@ -1,6 +1,6 @@
 {
   "name": "zerokolejek-nfz-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server and public API client for Polish NFZ public healthcare waiting times (zerokolejek.pl)",
   "type": "module",
   "main": "index.mjs",
