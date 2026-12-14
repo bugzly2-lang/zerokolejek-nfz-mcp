@@ -1,6 +1,7 @@
 # Zero kolejek — Polish NFZ Healthcare Queues MCP Server & Public API
 
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%26%20stdio-10b981)](https://zerokolejek.pl/api/mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/bugzly2-lang/zerokolejek-nfz-mcp/badge)](https://glama.ai/mcp/servers/bugzly2-lang/zerokolejek-nfz-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Public, read-only **Model Context Protocol (MCP)** server and **REST API** providing real-time Polish public healthcare (**NFZ — Narodowy Fundusz Zdrowia**) clinic waiting times across Poland, powered by [Zero kolejek](https://zerokolejek.pl).
@@ -101,6 +102,7 @@ curl -s "https://zerokolejek.pl/api/public/queues_list?city=Gda%C5%84sk&specialt
 
 - **Live NFZ Queue Map:** [https://zerokolejek.pl](https://zerokolejek.pl)
 - **Research Report (NFZ Estimates vs. Phone Verification):** [https://zerokolejek.pl/raport-nfz/](https://zerokolejek.pl/raport-nfz/)
+- **Glama MCP Listing:** [Zero kolejek NFZ MCP on Glama](https://glama.ai/mcp/servers/bugzly2-lang/zerokolejek-nfz-mcp) — browse tools, inspect quality score, or test online in [MCP Inspector](https://glama.ai/mcp/inspector)
 - **Upstream Open Data:** NFZ *Informator o Terminach Leczenia* (dane.gov.pl)
 
 ## License
