@@ -101,7 +101,9 @@ curl -s "https://zerokolejek.pl/api/public/queues_list?city=Gda%C5%84sk&specialt
 ## Links & Data Sources
 
 - **Live NFZ Queue Map:** [https://zerokolejek.pl](https://zerokolejek.pl)
-- **Research Report (NFZ Estimates vs. Phone Verification):** [https://zerokolejek.pl/raport-nfz/](https://zerokolejek.pl/raport-nfz/)
+- **MCP Documentation & Integration Guide:** [https://zerokolejek.pl/mcp/](https://zerokolejek.pl/mcp/)
+- **Reports (NFZ Estimates vs. Phone Verification):** [https://zerokolejek.pl/raporty/](https://zerokolejek.pl/raporty/) · [Pomorskie Report](https://zerokolejek.pl/raport-nfz/)
+- **Example Live Queue Directories:** [Psychiatra dziecięcy NFZ Warszawa](https://zerokolejek.pl/warszawa/psychiatra-dzieciecy/) · [Ortopeda CITO NFZ Warszawa](https://zerokolejek.pl/warszawa/ortopeda-cito/) · [Dentysta NFZ Kraków](https://zerokolejek.pl/krakow/dentysta/)
 - **Glama MCP Listing:** [Zero kolejek NFZ MCP on Glama](https://glama.ai/mcp/servers/bugzly2-lang/zerokolejek-nfz-mcp) — browse tools, inspect quality score, or test online in [MCP Inspector](https://glama.ai/mcp/inspector)
 - **Upstream Open Data:** NFZ *Informator o Terminach Leczenia* (dane.gov.pl)
 
